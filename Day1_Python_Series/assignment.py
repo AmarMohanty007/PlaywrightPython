@@ -14,4 +14,14 @@
 
 # print(oct(23) + oct(23))
 
-print(~(~2))
+# print(~(~2))
+
+
+# total = 10 + 20 + \
+#         30 + 40
+#
+# print(total)
+
+
+
+print(list(range(5)))

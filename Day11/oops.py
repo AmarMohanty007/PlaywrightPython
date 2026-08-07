@@ -11,11 +11,11 @@ This module covers:
 """
 
 # Import os module
-import os
+#import os
 
 
 # Example 1: Creating a class with methods and creating objects
-# class Myclass:
+# class my_class:
 #     def myfun(self):
 #         pass
 #
@@ -23,11 +23,11 @@ import os
 #         print(name)
 #
 # # Create objects from the class
-# mc1 = Myclass()
+# mc1 = my_class()
 # mc1.myfun()
 # mc1.display("John")
 #
-# mc2 = Myclass()
+# mc2 = my_class()
 # mc2.myfun()
 # mc2.display("Scott")
 
@@ -38,18 +38,18 @@ import os
 #         print("Samsung", self)
 #
 #     @staticmethod
-#     def my_apple(shape, operatingsystem):
-#         return shape, operatingsystem
+#     def my_apple(shape, operating_system):
+#         return shape, operating_system
 #
 # obj1 = Phones()
 # Phones.my_samsung("Phones")
-# print(obj1.my_apple(shape="Blue", operatingsystem="IOS"))
+# print(obj1.my_apple(shape="Blue", operating_system="IOS"))
 
 
 # Example 2: Instance Method vs Static Method
 # Note: 'self' inside a static method is just a parameter name; it doesn't refer to the object.
 #
-# class Myclass:
+# class my_class:
 #     def m1(self):
 #         print("this is instance method...")
 #
@@ -57,16 +57,16 @@ import os
 #     def m2(self, num):
 #         print(self, num)
 #
-# mc = Myclass()
+# mc = my_class()
 # mc.m1()      # Instance method - called on object
 # mc.m2(10, 20)  # Static method - can be called on object
 #
-# Myclass.m2(10, 20)  # Static methods can be accessed directly from the class
+# my_class.m2(10, 20)  # Static methods can be accessed directly from the class
 
 
 # Example 3: Class variables and instance variables
 #
-# class Myclass:
+# class my_class:
 #     a, b = 10, 20  # Class variables
 #
 #     def add(self):
@@ -75,7 +75,7 @@ import os
 #     def mul(self):
 #         print(self.a * self.b)
 #
-# mc = Myclass()
+# mc = my_class()
 # mc.add()   # 30
 # mc.mul()   # 200
 
@@ -84,7 +84,7 @@ import os
 #
 # i, j = 15, 25  # Global variables
 #
-# class Myclass:
+# class my_class:
 #     a, b = 10, 20  # Class variables
 #
 #     def add(self, x, y):
@@ -92,7 +92,7 @@ import os
 #         print(self.a + self.b)              # 30 - class variables
 #         print(i + j)                        # 40 - global variables
 #
-# mc = Myclass()
+# mc = my_class()
 # mc.add(100, 200)
 
 
@@ -100,7 +100,7 @@ import os
 #
 # a, b = 15, 25  # Global variables
 #
-# class Myclass:
+# class my_class:
 #     a, b = 10, 20  # Class variables
 #
 #     def add(self, a, b):
@@ -108,7 +108,7 @@ import os
 #         print(self.a + self.b)                           # 30 - class variables
 #         print(globals()['a'] + globals()['b'])           # 40 - access global variables
 #
-# mc = Myclass()
+# mc = my_class()
 # mc.add(100, 200)
 
 
@@ -117,7 +117,7 @@ import os
 # Constructors are used to initialize data
 # Constructors are invoked automatically when an object is created.
 #
-# class Myclass:
+# class my_class:
 #     def __init__(self):
 #         print("This is constructor...")
 #
@@ -127,33 +127,33 @@ import os
 #     def m2(self, x, y):
 #         return x + y
 #
-# mc = Myclass()  # Constructor is called automatically
+# mc = my_class()  # Constructor is called automatically
 # mc.m1()
 # print(mc.m2(10, 20))
 
 
 # Example 7: Constructor with parameters and class variables
 #
-# class Myclass:
+# class my_class:
 #     name = "john"  # Class variable
 #
 #     def __init__(self, name):
 #         print(name)           # David - local parameter
 #         print(self.name)      # John - class variable
 #
-# mc = Myclass("David")
+# mc = my_class("David")
 
 
 # Example 8a: Employee class with constructor and methods
 #
 # class Emp:
-#     def __init__(self, eid, ename, sal):
-#         self.eid = eid          # instance variable
-#         self.ename = ename      # instance variable
+#     def __init__(self, e_id, e_name, sal):
+#         self.e_id = e_id          # instance variable
+#         self.e_name = e_name      # instance variable
 #         self.sal = sal          # instance variable
 #
 #     def display(self):
-#         print(self.eid, self.ename, self.sal)
+#         print(self.e_id, self.e_name, self.sal)
 #
 # e1 = Emp(101, "John", 500000)
 # e1.display()   # 101 John 500000

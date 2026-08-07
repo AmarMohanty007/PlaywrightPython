@@ -90,23 +90,65 @@
 
 
 
-age = 25
-citizen = True
-
-if age >= 18:
-    if citizen:
-        print("Eligible to Vote")
-    else:
-        print("Not a Citizen")
-else:
-    print("Under Age")
-
-
+# age = 25
+# citizen = True
+#
+# if age >= 18:
+#     if citizen:
+#         print("Eligible to Vote")
+#     else:
+#         print("Not a Citizen")
+# else:
+#     print("Under Age")
 
 
+# day = 3
+#
+# match day:
+#     case 1:
+#         print("Monday")
+#     case 2:
+#         print("Tuesday")
+#     case 3:
+#         print("Wednesday")
+#     case _:
+#         print("Invalid")
 
 
 
+# for i in range(1, 6):
+#     print(i)
+
+
+# languages = ["Python", "Java", "C++"]
+#
+# for index, value in enumerate(languages):
+#     print(index, value)
+
+
+
+# square = lambda x: x * x      #Take a number and multiply it by itself
+#
+# print(square(5))
+
+
+# numbers = [1, 2, 3, 4]
+# result = list(map(lambda x: x * 2, numbers))        #Take a number and double it
+# print(result)
+#
+
+
+# numbers = [1, 2, 3, 4, 5, 6]
+# even = list(filter(lambda x: x % 2 == 0, numbers))      #Print only Even numbers
+# print(even)
+
+
+# numbers = [0, 0, 5]
+# print(any(numbers))
+
+
+numbers = [10, 20, 30, 40]
+print(sum(numbers))
 
 
 
