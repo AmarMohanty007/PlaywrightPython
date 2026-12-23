@@ -12,7 +12,7 @@
 
 # print((4+5)*5**(4-2));
 
-# print(oct(23) + oct(23))
+# print(oct(23) + oct(23))5333
 
 # print(~(~2))
 

@@ -3,7 +3,7 @@ Playwright introduction covering browser launch, page navigation, sync and async
 """
 
 import time
-import re
+## import re
 
 from playwright.sync_api import Page, expect
 
@@ -16,7 +16,7 @@ from playwright.sync_api import Page, expect
 # 7) page.get_by_test_id()
 
 
-def test_verify_pwlocators(page:Page):
+def test_verify_pw_locators(page:Page):
     # page.goto("https://demo.nopcommerce.com/")
     # #time.sleep(5) # seconds
     # page.wait_for_timeout(5000) # 500 ms = 5 secs
@@ -43,7 +43,8 @@ def test_verify_pwlocators(page:Page):
 
     # 5) page.get_by_placeholder()
     page.get_by_placeholder("Search store").fill("Apple MacBook Pro")
-    page.wait_for_timeout(5000)
+    ##page.wait_for_timeout(5000)
+    time.sleep(5)
 
     # 6) page.get_by_title()
     page.goto("https://testautomationpractice.blogspot.com/p/playwrightpractice.html")

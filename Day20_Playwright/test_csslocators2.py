@@ -6,7 +6,7 @@ Playwright locator lesson covering built-in locators, CSS locators, and locator 
 from playwright.sync_api import Page, expect
 
 
-# Test case covering the css locators in playwright scenario.
+# Test case covering the CSS locators in playwright scenario.
 def test_css_locators_in_playwright(page: Page):
     # Launch the URL
     page.goto("https://demowebshop.tricentis.com/")

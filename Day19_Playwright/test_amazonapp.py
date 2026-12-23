@@ -1,5 +1,5 @@
 """
-Playwright introduction covering browser launch, page navigation, sync and async tests, and basic assertions. This file focuses on amazonapp.
+Playwright introduction covering browser launch, page navigation, sync and async tests, and basic assertions. This file focuses on amazon_app.
 """
 
 from playwright.sync_api import expect, sync_playwright
@@ -51,8 +51,10 @@ def test_amazon_login():
             # wait for search box, perform a search and wait for results
             page.wait_for_selector('input#twotabsearchtextbox', timeout=10000)
             page.fill('input#twotabsearchtextbox', 'DJI Go Pro')
-            page.click('input#nav-search-submit-button')
-            page.wait_for_load_state('networkidle')
+            with page.expect_navigation(timeout=30000):
+                page.click('input#nav-search-submit-button')
+            page.wait_for_url("**/s?k=*", timeout=30000)
+            expect(page.locator('[data-component-type="s-search-result"]').first).to_be_visible(timeout=30000)
 
         finally:
             # Close browser/context to free resources
@@ -64,5 +66,4 @@ def test_amazon_login():
                 browser.close()
             except Exception:
                 pass
-
 

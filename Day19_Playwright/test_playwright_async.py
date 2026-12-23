@@ -2,7 +2,7 @@
 Playwright introduction covering browser launch, page navigation, sync and async tests, and basic assertions. This file focuses on playwright async.
 """
 
-# Pre-requisite for Asynchrouns execution
+# Pre-requisite for Asynchronous execution
 # install  pytest-asyncio
 # command:   pip install pytest-asyncio
 
@@ -11,11 +11,11 @@ import pytest
 
 # Test case covering the verifyPageUrl async scenario.
 @pytest.mark.asyncio
-async def test_verifyPageUrl_async():
+async def test_verify_page_url_async():
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=False)  #  headed mode
-        mypage = await browser.new_page()
-        await mypage.goto("https://demowebshop.tricentis.com/")
-        await expect(mypage).to_have_url("https://demowebshop.tricentis.com/")
+        my_page = await browser.new_page()
+        await my_page.goto("https://demowebshop.tricentis.com/")
+        await expect(my_page).to_have_url("https://demowebshop.tricentis.com/")
         await browser.close()
 

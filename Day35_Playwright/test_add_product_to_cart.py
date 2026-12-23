@@ -3,7 +3,12 @@ Playwright page-object-model lesson for login, product selection, cart verificat
 """
 
 import pytest
+import sys
+from pathlib import Path
 from playwright.sync_api import expect, Page
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 from loginpage import LoginPage
 from homepage import HomePage
 from cartpage import CartPage

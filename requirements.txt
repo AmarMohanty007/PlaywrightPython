@@ -24,3 +24,7 @@ requests
 text-unidecode
 typing_extensions
 urllib3
+Faker
+jsonschema
+openpyxl
+pytest-asyncio
